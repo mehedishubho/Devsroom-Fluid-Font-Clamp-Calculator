@@ -1,0 +1,69 @@
+/* Admin Styles */
+#dfcc-app {
+    margin: 20px 20px 0 0;
+}
+
+/* Custom Scrollbar for modern feel */
+.custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: #cbd5e1;
+    border-radius: 3px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background-color: #94a3b8;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translate3d(0, -10px, 0);
+    }
+    to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+    }
+}
+.animate-fade-in-down {
+    animation: fadeInDown 0.3s ease-out;
+}
+
+/* Tab Active States */
+.tab-button.active {
+    background-color: #ffffff;
+    color: #2563eb;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+/* Dragging styles */
+.size-row.dragging {
+    opacity: 0.5;
+    background-color: #f1f5f9;
+}
+.size-row.drag-over {
+    border-top: 2px solid #3b82f6;
+}
+
+/* WP Admin Overrides to prevent weird clashes */
+#dfcc-app input[type=number]::-webkit-inner-spin-button, 
+#dfcc-app input[type=number]::-webkit-outer-spin-button { 
+  -webkit-appearance: none; 
+  margin: 0; 
+}
+#dfcc-app input[type=number] {
+    -moz-appearance: textfield;
+}
+
+/* Preview Typography Base */
+.preview-text {
+    transition: font-size 0.3s ease, line-height 0.3s ease;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
